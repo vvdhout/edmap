@@ -10,7 +10,7 @@
   "license": "ISC",
   "dependencies": {
     "ejs": "^2.6.1",
-    "express": "^4.16.4",
+    "express": "^4.22.1",
     "path": "^0.12.7",
     "typed.js": "^2.0.10"
   },
